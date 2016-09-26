@@ -1,0 +1,1 @@
+Welcome to the Battle Park wiki! There's literally nothing here and the statistical probability of anything ever being here is very low.
